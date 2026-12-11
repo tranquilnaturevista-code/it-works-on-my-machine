@@ -1,10 +1,13 @@
 """It Works on My Machine: One Line Excuse entry.
 
 Writes one single-line excuse to /output/entry.txt, as required by
-the make.fun bounty. The output is fixed and deterministic: a
-specific confession (the /etc/hosts entry that made production
-secretly localhost), the exact hour of the demo, and the exact
-person watching the real server burn.
+the make.fun bounty. The output is fixed and deterministic, and its
+specificity is the joke's mechanism: the /etc/hosts entry silently
+rerouted api.prod to 127.0.0.1, so every "production" check really
+hit the developer's laptop — hence the demo that passed locally at
+09:41 while the CEO watched the real server, which no local test
+had ever touched, burn. The precise timestamp and witness turn a
+generic excuse into a confession with a paper trail.
 """
 
 from pathlib import Path
